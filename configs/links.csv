@@ -1,0 +1,15 @@
+device_a,port_a,device_b,port_b,kind
+PC0,FastEthernet0,Switch0,FastEthernet0/1,ethernet
+PC1,FastEthernet0,Switch0,FastEthernet1/1,ethernet
+PC2,FastEthernet0,Switch0,FastEthernet2/1,ethernet
+Switch0,FastEthernet3/1,Router0,FastEthernet0/0,ethernet
+PC3,FastEthernet0,Switch1,FastEthernet0/1,ethernet
+PC4,FastEthernet0,Switch1,FastEthernet1/1,ethernet
+PC5,FastEthernet0,Switch1,FastEthernet2/1,ethernet
+Switch1,FastEthernet3/1,Router1,FastEthernet0/0,ethernet
+PC6,FastEthernet0,Switch2,FastEthernet0/1,ethernet
+PC7,FastEthernet0,Switch2,FastEthernet1/1,ethernet
+PC8,FastEthernet0,Switch2,FastEthernet2/1,ethernet
+Switch2,FastEthernet3/1,Router2,FastEthernet0/0,ethernet
+Router0,Serial2/0,Router1,Serial2/0,serial
+Router1,Serial3/0,Router2,Serial2/0,serial
